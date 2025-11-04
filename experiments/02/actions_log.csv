@@ -1,0 +1,25 @@
+timestamp,action,file,status,details
+2025-11-03T18:58:19,encryption,sample2.txt,success,File encrypted successfully
+2025-11-03T18:58:19,encryption,sample3.csv.enc,success,File encrypted successfully
+2025-11-03T18:58:19,encryption,sample2.txt.enc,success,File encrypted successfully
+2025-11-03T18:58:19,encryption,sample3.csv.dec,success,File encrypted successfully
+2025-11-03T18:58:19,encryption,sample4.bin.enc,success,File encrypted successfully
+2025-11-03T18:58:19,encryption,sample4.bin,success,File encrypted successfully
+2025-11-03T18:58:19,encryption,sample1.txt,success,File encrypted successfully
+2025-11-03T18:58:19,encryption,sample2.txt.dec,success,File encrypted successfully
+2025-11-03T18:58:19,encryption,sample1.txt.dec,success,File encrypted successfully
+2025-11-03T18:58:19,encryption,sample4.bin.dec,success,File encrypted successfully
+2025-11-03T18:58:19,encryption,sample1.txt.enc,success,File encrypted successfully
+2025-11-03T18:58:19,encryption,sample3.csv,success,File encrypted successfully
+2025-11-03T18:58:19,decryption,sample1.txt.dec.enc,success,File decrypted successfully
+2025-11-03T18:58:19,decryption,sample3.csv.enc,success,File decrypted successfully
+2025-11-03T18:58:19,decryption,sample3.csv.enc.enc,success,File decrypted successfully
+2025-11-03T18:58:19,decryption,sample2.txt.enc,success,File decrypted successfully
+2025-11-03T18:58:19,decryption,sample4.bin.enc,success,File decrypted successfully
+2025-11-03T18:58:19,decryption,sample4.bin.dec.enc,success,File decrypted successfully
+2025-11-03T18:58:19,decryption,sample1.txt.enc.enc,success,File decrypted successfully
+2025-11-03T18:58:19,decryption,sample4.bin.enc.enc,success,File decrypted successfully
+2025-11-03T18:58:19,decryption,sample3.csv.dec.enc,success,File decrypted successfully
+2025-11-03T18:58:19,decryption,sample2.txt.dec.enc,success,File decrypted successfully
+2025-11-03T18:58:19,decryption,sample1.txt.enc,success,File decrypted successfully
+2025-11-03T18:58:19,decryption,sample2.txt.enc.enc,success,File decrypted successfully

@@ -1,0 +1,9 @@
+timestamp,action,file,status,details
+2025-11-03T18:58:03,encryption,sample2.txt,success,File encrypted successfully
+2025-11-03T18:58:03,encryption,sample4.bin,success,File encrypted successfully
+2025-11-03T18:58:03,encryption,sample1.txt,success,File encrypted successfully
+2025-11-03T18:58:03,encryption,sample3.csv,success,File encrypted successfully
+2025-11-03T18:58:03,decryption,sample3.csv.enc,success,File decrypted successfully
+2025-11-03T18:58:03,decryption,sample2.txt.enc,success,File decrypted successfully
+2025-11-03T18:58:03,decryption,sample4.bin.enc,success,File decrypted successfully
+2025-11-03T18:58:03,decryption,sample1.txt.enc,success,File decrypted successfully
